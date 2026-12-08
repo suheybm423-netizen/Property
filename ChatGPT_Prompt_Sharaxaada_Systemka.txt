@@ -1,0 +1,13 @@
+Waxaan rabaa inaad ii sharaxdo mashruucayga Django ee "Property Rental Management System" Af-Soomaali fudud oo cad. Waxaan kuu soo gelinayaa faylasha mashruuca; marka hore akhri, dabadeed sharaxaadda ku salee koodhka dhabta ah oo keliya. Ha mala-awaalin wax aanu mashruucu qaban.
+
+Sharaxaaddu ha daboolto:
+- Ujeeddada nidaamka iyo cidda isticmaasha.
+- Sida models-ka PropertyType, Property, Tenant, RentalAgreement, iyo RentPayment isugu xiran yihiin.
+- Shaqada forms.py, views.py, urls.py, templates-ka, admin-ka, settings-ka, iyo database-ka SQLite.
+- Socodka nidaamka: gelitaanka, raadinta guryaha, diiwaangelinta tenant-ka, samaynta heshiiska, gelinta lacag-bixinta, receipt-ka, iyo dhammeystirka heshiiska.
+- Sida validation-ku u shaqeeyo iyo sida xaaladda gurigu u noqoto rented ama available.
+- Waxa dashboard-ka iyo search-ku tusaan.
+
+U sharax qof baranaya Django: marka hore dulmar guud, kadibna qayb kasta si tartiib ah ugu sharax tusaalooyin ka imanaya faylashayda. Erayada farsamada ku qor English, macnahoodana Af-Soomaali ku sharax. Haddii wax aan ku caddayn koodhka, sheeg in aanay caddayn halkii aad qiyaasi lahayd.
+
+Waxaan kuu soo gelinayaa README.md, rental/models.py, rental/forms.py, rental/views.py, rental/urls.py, rental/admin.py, rental/tests.py, rental_system/settings.py, rental_system/urls.py, iyo templates-ka rental.
